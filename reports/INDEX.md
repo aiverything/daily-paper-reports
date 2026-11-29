@@ -20,3 +20,9 @@
 | 2026-11-27 | SpeechLLM | 발음 제어 | SpeechSplice: Pronunciation Control in Encoder-Decoder LLM-based TTS by Replacing Encoder Hidden States | 2611.30927 |
 | 2026-11-27 | Speech Foundation Model | 음성 토크나이저 | BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models | 2611.30723 |
 | 2026-11-27 | Speech Foundation Model | 음성 구간 검출 | ClusterVAD: Threshold-Free Unsupervised Voice Activity Detection with Pre-Trained Neural Representations | 2611.33059 |
+| 2026-11-30 | ASR | 다화자 인식 | Efficient Conversational Multi-Talker ASR with Predicted Speaker-Agnostic Activity Streams | 2611.26796 |
+| 2026-11-30 | ASR | 간투사 전사 | UMAI: UM Aware Inference with a Frozen Qwen3-ASR | 2611.34256 |
+| 2026-11-30 | SpeechLLM | 제로샷 음성 분류 | Definition-Guided In-Context Learning for Zero-Shot Spoken Language Understanding | 2611.28929 |
+| 2026-11-30 | SpeechLLM | 지시 따르기 TTS | InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS | 2611.33937 |
+| 2026-11-30 | Speech Foundation Model | 합성 음성 검출 | A Head-Level Investigative Study of Self-Supervised Backbones for Synthetic Speech Detection | 2611.34426 |
+| 2026-11-30 | Speech Foundation Model | 표현 분석 | Layer-wise Linear Probing of an Encoder-free Audio-capable Language Model | 2611.20954 |
