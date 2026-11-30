@@ -26,3 +26,9 @@
 | 2026-11-30 | SpeechLLM | 지시 따르기 TTS | InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS | 2611.33937 |
 | 2026-11-30 | Speech Foundation Model | 합성 음성 검출 | A Head-Level Investigative Study of Self-Supervised Backbones for Synthetic Speech Detection | 2611.34426 |
 | 2026-11-30 | Speech Foundation Model | 표현 분석 | Layer-wise Linear Probing of an Encoder-free Audio-capable Language Model | 2611.20954 |
+| 2026-12-01 | ASR | 화자 분할 | Hierarchical Permutation Consistency Learning for Self-Conditioned End-to-End Speaker Diarization | 2611.37193 |
+| 2026-12-01 | ASR | 추론 가속 | Accelerating Token-and-Duration Transducer ASR Inference: A Production Case Study of Parakeet TDT 0.6B | 2611.36848 |
+| 2026-12-01 | SpeechLLM | 동시 음성 번역 | Babelfish: Balancing Quality and Latency in SimulST | 2611.37088 |
+| 2026-12-01 | SpeechLLM | 자기 개선 학습 | Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data | 2611.36734 |
+| 2026-12-01 | Speech Foundation Model | 음성 코덱 | WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding | 2611.36921 |
+| 2026-12-01 | Speech Foundation Model | 도메인 적응 | Lightweight Adaptation of Self-Supervised Features using Discovered Spoken-Term Pairs | 2611.35657 |
