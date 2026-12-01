@@ -32,3 +32,9 @@
 | 2026-12-01 | SpeechLLM | 자기 개선 학습 | Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data | 2611.36734 |
 | 2026-12-01 | Speech Foundation Model | 음성 코덱 | WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding | 2611.36921 |
 | 2026-12-01 | Speech Foundation Model | 도메인 적응 | Lightweight Adaptation of Self-Supervised Features using Discovered Spoken-Term Pairs | 2611.35657 |
+| 2026-12-02 | ASR | 문맥과 억양 평가 | CARB: A Dataset for Evaluating Context, Accent, Response, and Phonetic Ambiguity in ASR | 2611.41260 |
+| 2026-12-02 | ASR | 키워드 부스팅 | Typhoon ASR Edge: A 33M-Parameter Thai Speech Recognition Model with Decode-Time Keyword Boosting | 2611.39339 |
+| 2026-12-02 | SpeechLLM | 능동 응답 평가 | ProactiveAudioBench: Evaluating Condition-Driven Responses in Audio Streams | 2611.41621 |
+| 2026-12-02 | SpeechLLM | 장문 음성 요약 | The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization | 2611.39970 |
+| 2026-12-02 | Speech Foundation Model | 모델 압축 | Towards High-performance and Fine-grained SSL Speech Foundation Models Pruning Using Sparsity-Aware Self-Pinching Gates | 2611.38714 |
+| 2026-12-02 | Speech Foundation Model | 음성 토크나이저 | Reproducing the Speech Labels of Qwen3-Omni's Talker: Mimi in bf16, and a Last-Frame Pitfall | 2611.32286 |
