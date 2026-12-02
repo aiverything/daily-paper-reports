@@ -38,3 +38,9 @@
 | 2026-12-02 | SpeechLLM | 장문 음성 요약 | The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization | 2611.39970 |
 | 2026-12-02 | Speech Foundation Model | 모델 압축 | Towards High-performance and Fine-grained SSL Speech Foundation Models Pruning Using Sparsity-Aware Self-Pinching Gates | 2611.38714 |
 | 2026-12-02 | Speech Foundation Model | 음성 토크나이저 | Reproducing the Speech Labels of Qwen3-Omni's Talker: Mimi in bf16, and a Last-Frame Pitfall | 2611.32286 |
+| 2026-12-03 | ASR | 모델 압축 | TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use | 2612.01891 |
+| 2026-12-03 | ASR | 화자 분할 | Exploring Text-to-Speech as a Data Source for Speaker Diarization | 2612.01804 |
+| 2026-12-03 | SpeechLLM | 음성 이해 추론 | Query-Oriented and Reasoning-Aware Perception for Versatile Speech Understanding | 2612.01740 |
+| 2026-12-03 | SpeechLLM | 음성 분리 | Speaker Separation via Audio Language Modeling | 2612.01470 |
+| 2026-12-03 | Speech Foundation Model | SSL 사전학습 | Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL | 2612.00731 |
+| 2026-12-03 | Speech Foundation Model | 음성 토크나이저 | Do Better Syllable Boundaries Improve Pure Spoken Language Models? | 2612.01115 |
