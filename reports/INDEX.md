@@ -44,3 +44,9 @@
 | 2026-12-03 | SpeechLLM | 음성 분리 | Speaker Separation via Audio Language Modeling | 2612.01470 |
 | 2026-12-03 | Speech Foundation Model | SSL 사전학습 | Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL | 2612.00731 |
 | 2026-12-03 | Speech Foundation Model | 음성 토크나이저 | Do Better Syllable Boundaries Improve Pure Spoken Language Models? | 2612.01115 |
+| 2026-12-04 | ASR | 방언 적응 | Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning | 2612.03953 |
+| 2026-12-04 | ASR | 비언어 발성 인식 | Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition | 2612.03742 |
+| 2026-12-04 | SpeechLLM | 판단 출력 설계 | Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions | 2612.04027 |
+| 2026-12-04 | SpeechLLM | 말차례 예측 | Guided Speaker Embedding Based Multiparty VAP | 2612.03513 |
+| 2026-12-04 | Speech Foundation Model | 표현 분석 | Recoverability Is Not Rule Learning: A Diagnostic Framework for Phonological Probing of Speech SSL Models | 2612.01164 |
+| 2026-12-04 | Speech Foundation Model | 음성 코덱 | Codec training with implicit bandwidth extension for high fidelity speech synthesis | 2611.36094 |
