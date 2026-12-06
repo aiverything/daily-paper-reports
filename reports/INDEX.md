@@ -50,3 +50,9 @@
 | 2026-12-04 | SpeechLLM | 말차례 예측 | Guided Speaker Embedding Based Multiparty VAP | 2612.03513 |
 | 2026-12-04 | Speech Foundation Model | 표현 분석 | Recoverability Is Not Rule Learning: A Diagnostic Framework for Phonological Probing of Speech SSL Models | 2612.01164 |
 | 2026-12-04 | Speech Foundation Model | 음성 코덱 | Codec training with implicit bandwidth extension for high fidelity speech synthesis | 2611.36094 |
+| 2026-12-07 | ASR | 저연산 인식 | Paxa PoopeyASR: A Syllable-Rate Speech Recognizer for Thai and English | 2612.05198 |
+| 2026-12-07 | ASR | 저자원 언어 평가 | FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition | 2612.04743 |
+| 2026-12-07 | SpeechLLM | 추론 가속 | Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs | 2612.06192 |
+| 2026-12-07 | SpeechLLM | 말차례 예측 | TurnBench (v1) Can Be Solved Without Predicting Turn-Taking: Lessons for Turn-Taking Benchmarks | 2612.05869 |
+| 2026-12-07 | Speech Foundation Model | 대화 음성 사전학습 | Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech | 2612.05410 |
+| 2026-12-07 | Speech Foundation Model | 음성 코덱 | 2D Learned Speech Compression with Content-Adaptive Time-Frequency Modeling | 2612.04940 |
