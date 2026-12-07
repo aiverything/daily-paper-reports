@@ -56,3 +56,11 @@
 | 2026-12-07 | SpeechLLM | 말차례 예측 | TurnBench (v1) Can Be Solved Without Predicting Turn-Taking: Lessons for Turn-Taking Benchmarks | 2612.05869 |
 | 2026-12-07 | Speech Foundation Model | 대화 음성 사전학습 | Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech | 2612.05410 |
 | 2026-12-07 | Speech Foundation Model | 음성 코덱 | 2D Learned Speech Compression with Content-Adaptive Time-Frequency Modeling | 2612.04940 |
+| 2026-12-08 | ASR | 생성형 음성 인식 | Xing-Audio4.0-ASR Technical Report | 2612.01575 |
+| 2026-12-08 | ASR | 다채널 인식 | Collapse of Learned Per-Bin Microphone Array Weighting in Multi-Channel Speech Recognition | 2612.00837 |
+| 2026-12-08 | SpeechLLM | 전이중 대화 | Known in Latent, Lost in Decoding: The Representation-Execution Gap in Full-Duplex Speech | 2612.07578 |
+| 2026-12-08 | SpeechLLM | 모달리티 연결 | Are All Models Multimodal? Linear Bridges Connect Frozen Models Within, Not Outside, Their Training Subspaces | 2611.36942 |
+| 2026-12-08 | Speech Foundation Model | 사전학습 순서 | Rethinking Text-First Pretraining for Audio Language Models | 2612.06721 |
+| 2026-12-08 | Speech Foundation Model | 잡음 강건성 | The Corrupted Yardstick: Clean References Can Mislead Head Attribution under Audio-Pipeline Corruption | 2612.07640 |
+| 2026-12-08 | STT 오류 교정 | 스트리밍 후편집 | Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training | 2612.05245 |
+| 2026-12-08 | STT 오류 교정 | 교정 데이터 합성 | Patient-Specific Residual-Error Modeling in Personalized Mandarin Dysarthric ASR: Distributional Fidelity and Correction Diagnostics | 2611.37554 |
