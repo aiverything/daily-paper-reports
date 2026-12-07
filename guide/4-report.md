@@ -10,7 +10,7 @@
 
 ```text
 # 음성 AI 새 논문 YYYY-MM-DD (요일)
-- **오늘의 논문**: n편 (ASR n편, SpeechLLM n편, Speech Foundation Model n편)
+- **오늘의 논문**: n편 (ASR n편, SpeechLLM n편, Speech Foundation Model n편, STT 오류 교정 n편)
 - **먼저 볼 것**: [논문 제목] (이유 한 문장)
 
 | 번호 | 분야 | 논문 | 한 줄 요약 |
@@ -48,6 +48,9 @@
 (같은 형식. 번호는 표와 같게 이어서 매길 것)
 
 ## Speech Foundation Model
+(같은 형식)
+
+## STT 오류 교정
 (같은 형식)
 ```
 

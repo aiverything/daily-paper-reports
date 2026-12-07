@@ -7,8 +7,9 @@
 | ASR | end-to-end ASR, RNN-T, CTC, Whisper 계열, multilingual ASR, diarization |
 | SpeechLLM | speech-language model, spoken dialogue, voice agent, LLM을 이용한 음성 이해와 생성 |
 | Speech Foundation Model | speech SSL, speech tokenizer, speech representation learning, audio pre-training |
+| STT 오류 교정 | STT(ASR) 결과를 LLM으로 고치는 방법. generative error correction, N-best 가설을 이용한 교정과 재채점(rescoring), 후편집(post-editing), 음성 정보를 함께 쓰는 교정, 고유명사와 전문 용어 교정, 교정 벤치마크와 분석 |
 
-여러 분야에 걸치는 논문은 가장 가까운 분야 하나에만 실을 것.
+여러 분야에 걸치는 논문은 가장 가까운 분야 하나에만 실을 것. STT 결과를 LLM으로 고치는 논문은 ASR이나 SpeechLLM이 아니라 STT 오류 교정에 실을 것.
 
 논문마다 세부 주제도 붙일 것. 그 논문이 다루는 문제를 두세 낱말로 적은 것이야(예: 다화자 인식, 도메인 적응, SSL 사전학습, 음성 코덱). INDEX.md에 같은 주제의 이름이 이미 있으면 그 이름을 그대로 쓸 것.
 
@@ -31,4 +32,4 @@
 - 각 분야의 핵심 주제를 우선하고, 음성 기술 자체가 목적이 아닌 응용(의료 진단, 뇌 신호 분석 등)은 다른 후보가 없을 때만 고를 것
 - 같은 세부 주제의 논문이 하루에 몰리지 않게 할 것
 - 고를 논문이 없는 분야는 "새 논문 없음"으로 적을 것
-- 세 분야 모두 없으면 리포트와 메일을 "오늘은 새로운 논문이 없습니다"로 짧게 마무리할 것
+- 모든 분야에 없으면 리포트와 메일을 "오늘은 새로운 논문이 없습니다"로 짧게 마무리할 것

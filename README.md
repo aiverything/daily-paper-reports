@@ -1,6 +1,6 @@
 # daily-paper-reports
 
-음성 AI 분야(ASR, SpeechLLM, Speech Foundation Model)에 새로 나온 논문을 골라 읽기 쉽게 정리하는 리포트 저장소.
+음성 AI 분야(ASR, SpeechLLM, Speech Foundation Model, STT 오류 교정)에 새로 나온 논문을 골라 읽기 쉽게 정리하는 리포트 저장소.
 
 ## 구조
 

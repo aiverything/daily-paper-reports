@@ -4,7 +4,7 @@
 
 ## 할 일
 
-음성 AI 분야(ASR, SpeechLLM, Speech Foundation Model)에 새로 나온 논문 중 볼 만한 것을 골라, 그 논문을 처음 보는 사람도 금방 이해할 수 있는 리포트로 정리할 것.
+음성 AI 분야(ASR, SpeechLLM, Speech Foundation Model, STT 오류 교정)에 새로 나온 논문 중 볼 만한 것을 골라, 그 논문을 처음 보는 사람도 금방 이해할 수 있는 리포트로 정리할 것.
 
 ## 읽을 파일
 

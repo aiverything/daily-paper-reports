@@ -14,6 +14,7 @@
 | 학회 논문집 | Interspeech: isca-archive.org. ICLR, NeurIPS, ICML: openreview.net, proceedings.mlr.press, proceedings.neurips.cc |
 | 코드와 모델 | huggingface.co. github.com 페이지가 열리지 않으면 `https://raw.githubusercontent.com/소유자/저장소/HEAD/README.md` |
 
+- STT 오류 교정 분야의 후보는 분류별 목록만으로는 잘 잡히지 않아. error correction, generative error correction, rescoring, post-editing 같은 낱말에 speech recognition이나 ASR을 붙여 따로 조회할 것
 - 셸의 curl과 페이지 열기 도구를 모두 시험할 것. PDF는 pdftotext나 pypdf로 텍스트로 바꿔 읽을 것
 - 한두 곳이 막혔다고 전체가 막혔다고 단정하지 말 것. 열어 보지 않은 사이트를 막혔다고 쓰지 말 것
 - 본문은 서론, 방법, 주요 결과표까지 읽을 것. 부록은 읽지 않아도 돼
