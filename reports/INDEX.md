@@ -64,3 +64,9 @@
 | 2026-12-08 | Speech Foundation Model | 잡음 강건성 | The Corrupted Yardstick: Clean References Can Mislead Head Attribution under Audio-Pipeline Corruption | 2612.07640 |
 | 2026-12-08 | STT 오류 교정 | 스트리밍 후편집 | Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training | 2612.05245 |
 | 2026-12-08 | STT 오류 교정 | 교정 데이터 합성 | Patient-Specific Residual-Error Modeling in Personalized Mandarin Dysarthric ASR: Distributional Fidelity and Correction Diagnostics | 2611.37554 |
+| 2026-12-09 | ASR | 지속 학습 | Continual Multilingual Automatic Speech Recognition Expansion via Identity-Guided Acoustic Modulation | 2612.10498 |
+| 2026-12-09 | ASR | 강건성 인증 | Roger? Probabilistic Certificates for Safety-Critical ATC Speech Recognition | 2612.10157 |
+| 2026-12-09 | SpeechLLM | 다자 대화 이해 | SitCom: Scaling Egocentric Multi-Party Spoken Dialogue for Situated Communication Assistance | 2612.11378 |
+| 2026-12-09 | SpeechLLM | 환각 평가 | HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models | 2612.08536 |
+| 2026-12-09 | Speech Foundation Model | SSL 사전학습 | Mocktail2Vec: Speech Pretraining Without Isolated Sources | 2612.09175 |
+| 2026-12-09 | Speech Foundation Model | 통합 인코더 | OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes across Text, Images and Speech | 2612.11176 |
