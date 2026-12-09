@@ -70,3 +70,8 @@
 | 2026-12-09 | SpeechLLM | 환각 평가 | HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models | 2612.08536 |
 | 2026-12-09 | Speech Foundation Model | SSL 사전학습 | Mocktail2Vec: Speech Pretraining Without Isolated Sources | 2612.09175 |
 | 2026-12-09 | Speech Foundation Model | 통합 인코더 | OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes across Text, Images and Speech | 2612.11176 |
+| 2026-12-10 | ASR | 도메인 적응 | Listen, Look Up, Learn: Towards Recursively Self-Improving Automatic Speech Recognition | 2612.12673 |
+| 2026-12-10 | ASR | 출력 단위 설계 | Syllable-based Tokenization Improves Robustness for Atypical Speech | 2612.12935 |
+| 2026-12-10 | SpeechLLM | 말하며 추론하기 | Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model | 2612.12517 |
+| 2026-12-10 | SpeechLLM | 부언어 반영 응답 | Heard but Not Spoken: Locating and Mitigating the Paralinguistic Bottleneck in Spoken Language Models with Warning-Elicited Preference Training | 2612.05670 |
+| 2026-12-10 | Speech Foundation Model | 교차 코퍼스 일반화 | Language or Corpus? A Controlled Benchmark of Handcrafted and Pretrained Speech Representations for Cross-Lingual Emotion Recognition | 2612.10494 |
