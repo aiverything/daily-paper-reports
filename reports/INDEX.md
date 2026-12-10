@@ -75,3 +75,8 @@
 | 2026-12-10 | SpeechLLM | 말하며 추론하기 | Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model | 2612.12517 |
 | 2026-12-10 | SpeechLLM | 부언어 반영 응답 | Heard but Not Spoken: Locating and Mitigating the Paralinguistic Bottleneck in Spoken Language Models with Warning-Elicited Preference Training | 2612.05670 |
 | 2026-12-10 | Speech Foundation Model | 교차 코퍼스 일반화 | Language or Corpus? A Controlled Benchmark of Handcrafted and Pretrained Speech Representations for Cross-Lingual Emotion Recognition | 2612.10494 |
+| 2026-12-11 | ASR | 저연산 인식 | VoxNexus-ASR-v1: Compact On-Device Streaming Speech Recognition | 2612.14803 |
+| 2026-12-11 | ASR | 마비말장애 인식 | A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels | 2612.13859 |
+| 2026-12-11 | SpeechLLM | 대화 중 작업 수행 | X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents | 2612.14829 |
+| 2026-12-11 | SpeechLLM | 구조화 오디오 캡션 | Qwen-Audio-3.1-Captioner Technical Report | 2612.14740 |
+| 2026-12-11 | Speech Foundation Model | 생성 목표 표현 | Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets | 2612.14317 |
