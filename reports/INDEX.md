@@ -80,3 +80,8 @@
 | 2026-12-11 | SpeechLLM | 대화 중 작업 수행 | X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents | 2612.14829 |
 | 2026-12-11 | SpeechLLM | 구조화 오디오 캡션 | Qwen-Audio-3.1-Captioner Technical Report | 2612.14740 |
 | 2026-12-11 | Speech Foundation Model | 생성 목표 표현 | Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets | 2612.14317 |
+| 2026-12-14 | ASR | LLM 기반 인식 학습 | How to Train a Frontier LLM-based ASR Model | 2612.15931 |
+| 2026-12-14 | ASR | 실험 자동화 | ATLAS: Agentic ASR Tuning for Research Labor Scaling | 2612.17287 |
+| 2026-12-14 | SpeechLLM | 전이중 대화 | AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent | 2612.13684 |
+| 2026-12-14 | SpeechLLM | 음성 에이전트 평가 | Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations | 2612.12131 |
+| 2026-12-14 | Speech Foundation Model | 목표 화자 인식 | Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention | 2612.17066 |
