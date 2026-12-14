@@ -85,3 +85,8 @@
 | 2026-12-14 | SpeechLLM | 전이중 대화 | AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent | 2612.13684 |
 | 2026-12-14 | SpeechLLM | 음성 에이전트 평가 | Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations | 2612.12131 |
 | 2026-12-14 | Speech Foundation Model | 목표 화자 인식 | Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention | 2612.17066 |
+| 2026-12-15 | ASR | 추론 가속 | Certified Frame Pruning for CTC-Based Speech and Text Recognition | 2612.18572 |
+| 2026-12-15 | ASR | 언어 식별 | How Widespread Is Accent-Language Confusion in MMS-LID? A Broad Sweep Across African Accents in AfriSpeech-200 | 2612.17648 |
+| 2026-12-15 | SpeechLLM | 음성 표현력 증류 | WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models | 2612.18324 |
+| 2026-12-15 | SpeechLLM | 합성 음성 보상 모델 | VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training | 2612.18832 |
+| 2026-12-15 | Speech Foundation Model | 표현 분석 | Difference in Task Performance on Sparse Speech Representations | 2612.18817 |
