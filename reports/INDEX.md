@@ -90,3 +90,8 @@
 | 2026-12-15 | SpeechLLM | 음성 표현력 증류 | WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models | 2612.18324 |
 | 2026-12-15 | SpeechLLM | 합성 음성 보상 모델 | VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training | 2612.18832 |
 | 2026-12-15 | Speech Foundation Model | 표현 분석 | Difference in Task Performance on Sparse Speech Representations | 2612.18817 |
+| 2026-12-16 | ASR | 단어 타임스탬프 | cohere-transcribe-2.0: Robust speech recognition with timestamps | 2612.19230 |
+| 2026-12-16 | ASR | 저자원 언어 평가 | Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script | 2612.20675 |
+| 2026-12-16 | SpeechLLM | 추론형 음성 에이전트 | Fish Audio Realtime1-Mini Technical Report | 2612.21664 |
+| 2026-12-16 | SpeechLLM | LLM 청각 능력 평가 | Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models | 2612.22854 |
+| 2026-12-16 | Speech Foundation Model | SSL 층 선택 | Efficient Layer Selection and Downstream Architecture Comparison for Frozen SSL-Based Cross-Corpus Speech Emotion Recognition | 2612.22057 |
