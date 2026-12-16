@@ -95,3 +95,9 @@
 | 2026-12-16 | SpeechLLM | 추론형 음성 에이전트 | Fish Audio Realtime1-Mini Technical Report | 2612.21664 |
 | 2026-12-16 | SpeechLLM | LLM 청각 능력 평가 | Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models | 2612.22854 |
 | 2026-12-16 | Speech Foundation Model | SSL 층 선택 | Efficient Layer Selection and Downstream Architecture Comparison for Frozen SSL-Based Cross-Corpus Speech Emotion Recognition | 2612.22057 |
+| 2026-12-17 | ASR | 문맥 편향 | Note to Self: Grounded Entity Memory for Conversational ASR | 2612.23471 |
+| 2026-12-17 | ASR | 잡음 강건성 | RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement | 2612.20486 |
+| 2026-12-17 | SpeechLLM | 음성 표현 제어 | Think Acoustically, Speak Expressively: Zero-Resource Agent-Driven Synthesis for Controllable Speech Dialogue | 2612.21454 |
+| 2026-12-17 | SpeechLLM | 전이중 대화 | Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue | 2612.23558 |
+| 2026-12-17 | Speech Foundation Model | 스케일링 법칙 | Scaling Laws for Speech-Only Language Models | 2612.24604 |
+| 2026-12-17 | Speech Foundation Model | 합성 음성 검출 | AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks | 2612.23279 |
