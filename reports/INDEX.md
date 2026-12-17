@@ -101,3 +101,7 @@
 | 2026-12-17 | SpeechLLM | 전이중 대화 | Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue | 2612.23558 |
 | 2026-12-17 | Speech Foundation Model | 스케일링 법칙 | Scaling Laws for Speech-Only Language Models | 2612.24604 |
 | 2026-12-17 | Speech Foundation Model | 합성 음성 검출 | AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks | 2612.23279 |
+| 2026-12-18 | ASR | 지식 증류 | Better Selection, Worse Recognition? Joint Relative and Absolute Supervision for N-Best ASR Distillation | 2612.26096 |
+| 2026-12-18 | ASR | 저자원 언어 인식 | Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR | 2612.25566 |
+| 2026-12-18 | SpeechLLM | 대화 상태 유지 | Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models | 2612.25816 |
+| 2026-12-18 | SpeechLLM | 추론 조종 | How Synthetic Sounds Steer Chain-of-Thought in Large Audio-Language Models | 2612.25904 |
