@@ -105,3 +105,8 @@
 | 2026-12-18 | ASR | 저자원 언어 인식 | Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR | 2612.25566 |
 | 2026-12-18 | SpeechLLM | 대화 상태 유지 | Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models | 2612.25816 |
 | 2026-12-18 | SpeechLLM | 추론 조종 | How Synthetic Sounds Steer Chain-of-Thought in Large Audio-Language Models | 2612.25904 |
+| 2026-12-21 | ASR | 문맥 편향 | Streaming Contextual Biasing for On-Device Speech LLMs | 2612.27663 |
+| 2026-12-21 | ASR | 공개 데이터 학습 | Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data | 2612.28904 |
+| 2026-12-21 | SpeechLLM | KV 캐시 관리 | DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models | 2612.29415 |
+| 2026-12-21 | SpeechLLM | LLM 심판 신뢰성 | Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation | 2612.28509 |
+| 2026-12-21 | Speech Foundation Model | 판단 출력 설계 | Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2 | 2612.27526 |
