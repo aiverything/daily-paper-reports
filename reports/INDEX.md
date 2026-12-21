@@ -110,3 +110,6 @@
 | 2026-12-21 | SpeechLLM | KV 캐시 관리 | DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models | 2612.29415 |
 | 2026-12-21 | SpeechLLM | LLM 심판 신뢰성 | Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation | 2612.28509 |
 | 2026-12-21 | Speech Foundation Model | 판단 출력 설계 | Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2 | 2612.27526 |
+| 2026-12-22 | ASR | 대화 분리 | Conversation FM: Tuning into Any Conversation in Acoustic Spaces | 2612.12241 |
+| 2026-12-22 | SpeechLLM | 다화자 음성 번역 | Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation | 2612.30247 |
+| 2026-12-22 | SpeechLLM | 음성 에이전트 평가 | AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time? | 2612.30293 |
