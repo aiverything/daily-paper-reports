@@ -113,3 +113,8 @@
 | 2026-12-22 | ASR | 대화 분리 | Conversation FM: Tuning into Any Conversation in Acoustic Spaces | 2612.12241 |
 | 2026-12-22 | SpeechLLM | 다화자 음성 번역 | Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation | 2612.30247 |
 | 2026-12-22 | SpeechLLM | 음성 에이전트 평가 | AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time? | 2612.30293 |
+| 2026-12-23 | ASR | 목표 화자 인식 | TS-Encoder: Target-Speaker-Aware Speech Encoding for Speech LLMs in Overlapping Speech | 2612.33382 |
+| 2026-12-23 | SpeechLLM | 검색 증강 생성 | SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs | 2612.35317 |
+| 2026-12-23 | SpeechLLM | 지시 따르기 TTS | PATHOS-TTS: Path-Specific Causal Emotion Editing Through Instruction Planning and Native Acoustic Conditioning | 2612.33294 |
+| 2026-12-23 | Speech Foundation Model | 적대적 강건성 | Robustness After Specialization: Installing Adversarial Robustness in Speech Foundation Model Descendants | 2612.32518 |
+| 2026-12-23 | Speech Foundation Model | 음성 코덱 | FlowVQ: A Flow-based Speech Quantification and Reconstruction Method for Neural Codec in Speech Communication | 2612.34177 |
