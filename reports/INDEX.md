@@ -118,3 +118,8 @@
 | 2026-12-23 | SpeechLLM | 지시 따르기 TTS | PATHOS-TTS: Path-Specific Causal Emotion Editing Through Instruction Planning and Native Acoustic Conditioning | 2612.33294 |
 | 2026-12-23 | Speech Foundation Model | 적대적 강건성 | Robustness After Specialization: Installing Adversarial Robustness in Speech Foundation Model Descendants | 2612.32518 |
 | 2026-12-23 | Speech Foundation Model | 음성 코덱 | FlowVQ: A Flow-based Speech Quantification and Reconstruction Method for Neural Codec in Speech Communication | 2612.34177 |
+| 2026-12-24 | ASR | 다화자 인식 | dots.scribe Technical Report | 2612.37240 |
+| 2026-12-24 | ASR | 콜센터 인식 평가 | ThinkVoice-Santral: A Turkish Call Center ASR Evaluation Set | 2612.36347 |
+| 2026-12-24 | SpeechLLM | 부언어 반영 응답 | CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue | 2612.36528 |
+| 2026-12-24 | SpeechLLM | 추론 가속 | RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech | 2612.36890 |
+| 2026-12-24 | Speech Foundation Model | 음성 캡션 정렬 | SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment | 2612.34272 |
