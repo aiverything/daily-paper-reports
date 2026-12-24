@@ -123,3 +123,9 @@
 | 2026-12-24 | SpeechLLM | 부언어 반영 응답 | CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue | 2612.36528 |
 | 2026-12-24 | SpeechLLM | 추론 가속 | RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech | 2612.36890 |
 | 2026-12-24 | Speech Foundation Model | 음성 캡션 정렬 | SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment | 2612.34272 |
+| 2026-12-25 | ASR | 다화자 인식 | End-to-end Streaming Speaker-Attributed ASR for Continuous Audio | 2612.38703 |
+| 2026-12-25 | ASR | 잡음 강건성 | Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping | 2612.39586 |
+| 2026-12-25 | SpeechLLM | 합성 음성 보상 모델 | ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation | 2612.38581 |
+| 2026-12-25 | SpeechLLM | 지속 학습 | AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills | 2612.38166 |
+| 2026-12-25 | Speech Foundation Model | 음성 코덱 | Agreeing on Allocation: Shared-Prefix Selective Adaptation for Frozen Speech Codecs | 2612.38256 |
+| 2026-12-25 | STT 오류 교정 | 고유명사 교정 | Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition | 2612.38649 |
