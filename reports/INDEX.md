@@ -129,3 +129,8 @@
 | 2026-12-25 | SpeechLLM | 지속 학습 | AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills | 2612.38166 |
 | 2026-12-25 | Speech Foundation Model | 음성 코덱 | Agreeing on Allocation: Shared-Prefix Selective Adaptation for Frozen Speech Codecs | 2612.38256 |
 | 2026-12-25 | STT 오류 교정 | 고유명사 교정 | Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition | 2612.38649 |
+| 2026-12-28 | ASR | 음성학 지식 주입 | Is Explicit Phonetic Knowledge Worth It for Whisper? Cue Weighting and Knowledge Injection for the Korean Lenis-Aspirated-Fortis Contrast | 2612.41034 |
+| 2026-12-28 | ASR | 다화자 인식 | RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction | 2612.40614 |
+| 2026-12-28 | SpeechLLM | 모달리티 연결 | SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It | 2612.39974 |
+| 2026-12-28 | SpeechLLM | 음성 에이전트 평가 | AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents | 2612.40235 |
+| 2026-12-28 | Speech Foundation Model | 표현 분석 | Pretraining Objective, Not Input Representation, Shapes Item-Level Severity Classification of Korean Articulation Disorders from Few Speakers | 2612.40546 |
