@@ -134,3 +134,7 @@
 | 2026-12-28 | SpeechLLM | 모달리티 연결 | SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It | 2612.39974 |
 | 2026-12-28 | SpeechLLM | 음성 에이전트 평가 | AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents | 2612.40235 |
 | 2026-12-28 | Speech Foundation Model | 표현 분석 | Pretraining Objective, Not Input Representation, Shapes Item-Level Severity Classification of Korean Articulation Disorders from Few Speakers | 2612.40546 |
+| 2026-12-29 | ASR | 문맥 편향 | One Gate, Two Channels: Separating Prefix Support from Word Rewards in Acoustic Hotword Filtering | 2612.26099 |
+| 2026-12-29 | SpeechLLM | 동시 음성 번역 | LIVoice-Simul Technical Report | 2612.26159 |
+| 2026-12-29 | SpeechLLM | 전이중 대화 | Duplex-Qwen3-4B: A Full-Duplex Language Model That Listens While It Speaks | 2612.28729 |
+| 2026-12-29 | Speech Foundation Model | 음성 코덱 | Baseline Systems for the Second Low-Resource Audio Codec Challenge (LRAC 2.0) | 2612.35814 |
