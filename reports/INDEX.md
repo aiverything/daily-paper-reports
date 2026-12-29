@@ -138,3 +138,10 @@
 | 2026-12-29 | SpeechLLM | 동시 음성 번역 | LIVoice-Simul Technical Report | 2612.26159 |
 | 2026-12-29 | SpeechLLM | 전이중 대화 | Duplex-Qwen3-4B: A Full-Duplex Language Model That Listens While It Speaks | 2612.28729 |
 | 2026-12-29 | Speech Foundation Model | 음성 코덱 | Baseline Systems for the Second Low-Resource Audio Codec Challenge (LRAC 2.0) | 2612.35814 |
+| 2026-12-30 | ASR | 다화자 인식 | Hypothesis Clustering and Merging with Metadata Token for Recognizing Real Multi-talker Speech | 2612.41906 |
+| 2026-12-30 | ASR | 추론 가속 | Learning Progressive Frame Compression in Speech Encoders | 2612.43485 |
+| 2026-12-30 | SpeechLLM | 설명 충실성 평가 | Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations | 2612.43503 |
+| 2026-12-30 | SpeechLLM | 전이중 대화 | LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex | 2612.44721 |
+| 2026-12-30 | Speech Foundation Model | 음성 분리 | CoReSep: Input Composition for Unifying Speech Separation and Target Speaker Extraction with a Pretrained Speech Foundation Model | 2612.43705 |
+| 2026-12-30 | Speech Foundation Model | 음성 토크나이저 | Diagnosing and Mitigating the Intonation Bottleneck in Semantic Audio Tokens | 2612.42612 |
+| 2026-12-30 | STT 오류 교정 | 비유창성 전사 | Speech-LLM for Faithful Disfluency-aware L2 Transcription | 2612.42382 |
