@@ -145,3 +145,8 @@
 | 2026-12-30 | Speech Foundation Model | 음성 분리 | CoReSep: Input Composition for Unifying Speech Separation and Target Speaker Extraction with a Pretrained Speech Foundation Model | 2612.43705 |
 | 2026-12-30 | Speech Foundation Model | 음성 토크나이저 | Diagnosing and Mitigating the Intonation Bottleneck in Semantic Audio Tokens | 2612.42612 |
 | 2026-12-30 | STT 오류 교정 | 비유창성 전사 | Speech-LLM for Faithful Disfluency-aware L2 Transcription | 2612.42382 |
+| 2026-12-31 | ASR | 마비말장애 인식 | Long-Context Adaptation and Test-Time Self-Training for ASR on Dysarthric Speech | 2612.46818 |
+| 2026-12-31 | ASR | 성조 레이블 잡음 | ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition | 2612.46020 |
+| 2026-12-31 | SpeechLLM | 편집 가능한 음성 합성 | SpeechScript: Text-to-Speech as Program Generation | 2612.42632 |
+| 2026-12-31 | SpeechLLM | 전이중 대화 | VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout | 2612.46430 |
+| 2026-12-31 | Speech Foundation Model | 합성 음성 검출 | When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates | 2612.46938 |
