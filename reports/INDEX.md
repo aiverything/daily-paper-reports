@@ -150,3 +150,8 @@
 | 2026-12-31 | SpeechLLM | 편집 가능한 음성 합성 | SpeechScript: Text-to-Speech as Program Generation | 2612.42632 |
 | 2026-12-31 | SpeechLLM | 전이중 대화 | VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout | 2612.46430 |
 | 2026-12-31 | Speech Foundation Model | 합성 음성 검출 | When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates | 2612.46938 |
+| 2027-01-01 | ASR | 화자 분할 | UniDiar: Joint Diarization of Speakers and Anonymous Sound Events | 2612.46179 |
+| 2027-01-01 | ASR | 추론 가속 | Prefix-Conditioned Acoustic Shortlist Reranking for Speculative ASR | 2612.48071 |
+| 2027-01-01 | SpeechLLM | 지식 편집 | Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech | 2612.47343 |
+| 2027-01-01 | SpeechLLM | 전이중 대화 | Listen Deep, Speak Fast: Folding Looped Language Models for Full-Duplex Spoken Dialogue | 2612.48807 |
+| 2027-01-01 | Speech Foundation Model | 합성 음성 검출 | VocAxis: A Vocoder Axis for Speech Deepfake Detection Using Whitened Representations from Frozen Self-Supervised Encoders | 2612.47688 |
